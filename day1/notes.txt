@@ -1,0 +1,4 @@
+Day 1 - Linux basics
+
+1.Linux
+Linux is a OS used on most servers in production environments. Cloud platforms like AWS, Azure, and GCP run mainly on Linux.
